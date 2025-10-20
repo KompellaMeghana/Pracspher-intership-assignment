@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+apps/web/node_modules/
+packages/ui/node_modules/
+packages/config/node_modules/
+
+# Next.js build output
+.next/
+**/.next/
+
+# TurboRepo cache
+.turbo/
+
+# pnpm lock file
+pnpm-lock.yaml
+
+# Runtime / Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Package build output
+packages/**/dist/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
